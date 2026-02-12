@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Color Blaze Shooter</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <main class="layout">
+    <header class="hud">
+      <div class="hud-item">Уровень: <span id="level">1</span></div>
+      <div class="hud-item">Очки: <span id="score">0</span></div>
+      <div class="hud-item">Серия: <span id="combo">x0</span></div>
+      <button id="audioToggle" class="hud-button">🔊</button>
+    </header>
+
+    <section class="board-wrap">
+      <canvas id="gameCanvas" width="420" height="700" aria-label="Игровое поле"></canvas>
+      <div id="message" class="message hidden"></div>
+    </section>
+
+    <footer class="controls">
+      <div class="next-shot">Следующий цвет: <span id="nextColorBadge" class="color-badge"></span></div>
+      <button id="restartButton">Перезапуск</button>
+    </footer>
+  </main>
+
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
